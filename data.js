@@ -9,8 +9,8 @@ const DATA = [
   
   // Б - Cyrillic B
   { word: "байк", transliteration: "baik", meaning: "bike" },
-  { word: "бі語", transliteration: "biolia", meaning: "biology" },
-  { word: "блакиט", transliteration: "blakyt", meaning: "blue" },
+  { word: "біологія", transliteration: "biolohiya", meaning: "biology" },
+  { word: "блакитний", transliteration: "blakytnyy", meaning: "blue" },
   { word: "борщ", transliteration: "borsch", meaning: "borscht" },
   { word: "бібліотека", transliteration: "biblioteka", meaning: "library" },
   
@@ -38,13 +38,13 @@ const DATA = [
   // Е - Cyrillic E
   { word: "енергія", transliteration: "energiya", meaning: "energy" },
   { word: "експорт", transliteration: "eksport", meaning: "export" },
-  { word: "единорог", transliteration: "edynorog", meaning: "unicorn" },
+  { word: "єдиноріг", transliteration: "yedynorih", meaning: "unicorn" },
   { word: "екран", transliteration: "ekran", meaning: "screen" },
   { word: "ехідна", transliteration: "ekhidna", meaning: "echidna" },
   
-  // Ё - Cyrillic Yo
-  { word: "ёлка", transliteration: "yolka", meaning: "Christmas tree" },
-  { word: "ёж", transliteration: "yozh", meaning: "hedgehog" },
+  // Є - Cyrillic YE
+  { word: "єнот", transliteration: "yenot", meaning: "raccoon" },
+  { word: "ємність", transliteration: "yemnist", meaning: "capacity" },
   
   // Ж - Cyrillic ZH
   { word: "жаба", transliteration: "zhaba", meaning: "frog" },
@@ -60,14 +60,14 @@ const DATA = [
   { word: "зірка", transliteration: "zirka", meaning: "star" },
   { word: "зустріч", transliteration: "zustrich", meaning: "meeting" },
   
-  // И - Cyrillic Y (short i)
+  // Ї - Cyrillic YI
   { word: "їжак", transliteration: "yizhak", meaning: "hedgehog" },
   { word: "їхати", transliteration: "yikhaty", meaning: "to go" },
   
   // І - Cyrillic I
   { word: "ідея", transliteration: "ideya", meaning: "idea" },
   { word: "іспит", transliteration: "ispyt", meaning: "exam" },
-  { word: "іді́йн", transliteration: "idiynyy", meaning: "ideological" },
+  { word: "ідейний", transliteration: "ideynyy", meaning: "ideological" },
   
   // Й - Cyrillic Y
   { word: "йогурт", transliteration: "yogurt", meaning: "yogurt" },
@@ -84,11 +84,11 @@ const DATA = [
   { word: "ліс", transliteration: "lis", meaning: "forest" },
   { word: "ліфт", transliteration: "lift", meaning: "elevator" },
   { word: "листак", transliteration: "lystak", meaning: "leaf" },
-  { word: "лимон", transliteration: "lymom", meaning: "lemon" },
+  { word: "лимон", transliteration: "lymon", meaning: "lemon" },
   { word: "лиця", transliteration: "lytsya", meaning: "faces" },
   
   // М - Cyrillic M
-  { word: "мамa", transliteration: "mama", meaning: "mother" },
+  { word: "мама", transliteration: "mama", meaning: "mother" },
   { word: "місяць", transliteration: "misyats", meaning: "month" },
   { word: "м'ясо", transliteration: "myaso", meaning: "meat" },
   { word: "машина", transliteration: "mashyna", meaning: "car" },
@@ -102,17 +102,17 @@ const DATA = [
   { word: "нобель", transliteration: "nobel", meaning: "Nobel" },
   
   // О - Cyrillic O
-  { word: "окно", transliteration: "okno", meaning: "window" },
+  { word: "океан", transliteration: "okean", meaning: "ocean" },
   { word: "олія", transliteration: "oliya", meaning: "oil" },
-  { word: "оның", transliteration: "onyy", meaning: "its" },
+  { word: "оновлення", transliteration: "onovlennya", meaning: "update" },
   { word: "оцет", transliteration: "otset", meaning: "vinegar" },
-  { word: "オдяг", transliteration: "odyah", meaning: "clothes" },
+  { word: "одяг", transliteration: "odyah", meaning: "clothes" },
   
   // П - Cyrillic P
   { word: "палиця", transliteration: "palytsia", meaning: "stick" },
   { word: "папір", transliteration: "papir", meaning: "paper" },
   { word: "парк", transliteration: "park", meaning: "park" },
-  { word: "петух", transliteration: "petukh", meaning: "rooster" },
+  { word: "півень", transliteration: "piven", meaning: "rooster" },
   { word: "пісня", transliteration: "pisnya", meaning: "song" },
   
   // Р - Cyrillic R
@@ -125,7 +125,7 @@ const DATA = [
   // С - Cyrillic S
   { word: "сніг", transliteration: "snig", meaning: "snow" },
   { word: "сонце", transliteration: "sontse", meaning: "sun" },
-  { word: "сахар", transliteration: "sakhar", meaning: "sugar" },
+  { word: "сало", transliteration: "salo", meaning: "lard" },
   { word: "скорпіон", transliteration: "skorpion", meaning: "scorpion" },
   { word: "супозиторій", transliteration: "supozytoriiy", meaning: "suppository" },
   
@@ -134,14 +134,14 @@ const DATA = [
   { word: "тисяча", transliteration: "tysyacha", meaning: "thousand" },
   { word: "температура", transliteration: "temperatura", meaning: "temperature" },
   { word: "теплиця", transliteration: "teplytsya", meaning: "greenhouse" },
-  { word: "ティ", transliteration: "ty", meaning: "you" },
+  { word: "ти", transliteration: "ty", meaning: "you" },
   
   // У - Cyrillic U
-  { word: "улиця", transliteration: "ulytsia", meaning: "street" },
+  { word: "усмішка", transliteration: "usmishka", meaning: "smile" },
   { word: "удар", transliteration: "udar", meaning: "blow" },
-  { word: "унікальний", transliteration: "unikalniy", meaning: "unique" },
+  { word: "унікальний", transliteration: "unikalnyy", meaning: "unique" },
   { word: "уроки", transliteration: "uroki", meaning: "lessons" },
-  { word: "упакування", transliteration: "upakovanya", meaning: "packaging" },
+  { word: "упакування", transliteration: "upakovannya", meaning: "packaging" },
   
   // Ф - Cyrillic F
   { word: "факт", transliteration: "fakt", meaning: "fact" },
@@ -153,8 +153,8 @@ const DATA = [
   // Х - Cyrillic KH
   { word: "хата", transliteration: "khata", meaning: "hut" },
   { word: "хліб", transliteration: "khlib", meaning: "bread" },
-  { word: "хорошо", transliteration: "khorosho", meaning: "well" },
-  { word: "химія", transliteration: "khimiya", meaning: "chemistry" },
+  { word: "характер", transliteration: "kharakter", meaning: "character" },
+  { word: "хімія", transliteration: "khimiya", meaning: "chemistry" },
   { word: "художник", transliteration: "khudozhnyk", meaning: "artist" },
   
   // Ц - Cyrillic TS
@@ -179,14 +179,14 @@ const DATA = [
   { word: "штучка", transliteration: "shtuchka", meaning: "thing" },
   
   // Щ - Cyrillic SHCH
-  { word: "щека", transliteration: "shcheka", meaning: "cheek" },
-  { word: "щетка", transliteration: "shchetka", meaning: "brush" },
-  { word: "щоденник", transliteration: "shchodennyк", meaning: "diary" },
+  { word: "щока", transliteration: "shchoka", meaning: "cheek" },
+  { word: "щітка", transliteration: "shchitka", meaning: "brush" },
+  { word: "щоденник", transliteration: "shchodennyk", meaning: "diary" },
   { word: "щит", transliteration: "shchit", meaning: "shield" },
   { word: "щасливий", transliteration: "shchaslyvyy", meaning: "happy" },
   
   // Ь - Soft Sign
-  { word: "смять", transliteration: "smyat", meaning: "to crumple" },
+  { word: "кінь", transliteration: "kin", meaning: "horse" },
   { word: "вість", transliteration: "vist", meaning: "news" },
   
   // Ю - Cyrillic YU
@@ -194,13 +194,13 @@ const DATA = [
   { word: "юність", transliteration: "yunist", meaning: "youth" },
   { word: "юридичний", transliteration: "yurydychniy", meaning: "legal" },
   { word: "юнга", transliteration: "yunga", meaning: "cabin boy" },
-  { word: "юля", transliteration: "yulya", meaning: "Julia" },
+  { word: "Юлія", transliteration: "yuliya", meaning: "Julia" },
   
   // Я - Cyrillic YA
   { word: "ягода", transliteration: "yagoda", meaning: "berry" },
-  { word: "якорь", transliteration: "yakor", meaning: "anchor" },
-  { word: "язик", transliteration: "yazyk", meaning: "language" },
-  { word: "ящик", transliteration: "yaschyk", meaning: "box" },
+  { word: "якір", transliteration: "yakir", meaning: "anchor" },
+  { word: "язик", transliteration: "yazyk", meaning: "tongue" },
+  { word: "ящик", transliteration: "yashchyk", meaning: "box" },
   { word: "ясень", transliteration: "yasen", meaning: "ash tree" },
 ];
 
