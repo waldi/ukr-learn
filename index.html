@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Українська - Читання Кирилиці</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>🇺🇦 Українська - Cyrillic Reader</h1>
+    <p class="subtitle">Rapid Ukrainian reading automation</p>
+  </header>
+
+  <!-- Main Container -->
+  <div class="container">
+    <!-- Mode Selector -->
+    <nav class="mode-nav">
+      <button class="mode-btn active" data-mode="flashcard" id="btn-flashcard">
+        📇 Flashcard
+      </button>
+      <button class="mode-btn" data-mode="speed" id="btn-speed">
+        ⚡ Speed Reading
+      </button>
+      <button class="mode-btn" data-mode="typing" id="btn-typing">
+        ✍️ Typing
+      </button>
+    </nav>
+
+    <!-- FLASHCARD MODE -->
+    <section id="mode-flashcard" class="mode-section active">
+      <div class="controls">
+        <button id="shuffle-toggle" class="btn-secondary">🔀 Shuffle</button>
+        <button id="audio-toggle" class="btn-secondary">🔊 Audio</button>
+      </div>
+
+      <div class="flashcard-container">
+        <div id="flashcard" class="flashcard">
+          <div class="card-word" id="card-word">Завантаження...</div>
+          <div class="card-flip-hint">Натисніть або натисніть пробіл</div>
+        </div>
+      </div>
+
+      <div class="flashcard-details" id="flashcard-details" style="display: none;">
+        <div class="detail">
+          <strong>Як вимовляється:</strong>
+          <div id="detail-transliteration" class="detail-value"></div>
+        </div>
+        <div class="detail">
+          <strong>Значення:</strong>
+          <div id="detail-meaning" class="detail-value"></div>
+        </div>
+      </div>
+
+      <div class="button-group">
+        <button id="fc-again" class="btn-feedback again">Again</button>
+        <button id="fc-good" class="btn-feedback good">Good</button>
+      </div>
+
+      <div class="progress">
+        <div class="progress-text">
+          Слово <span id="fc-current">1</span> з <span id="fc-total">0</span>
+        </div>
+        <div class="progress-bar">
+          <div id="fc-progress-fill" class="progress-fill"></div>
+        </div>
+        <div class="stats">
+          ✓ <span id="fc-correct">0</span> / ✗ <span id="fc-incorrect">0</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPEED READING MODE -->
+    <section id="mode-speed" class="mode-section">
+      <div class="controls">
+        <label for="speed-select">Швидкість:</label>
+        <select id="speed-select" class="control-select">
+          <option value="slow">🐢 Повільна (3 сек)</option>
+          <option value="medium" selected>🚶 Середня (2 сек)</option>
+          <option value="fast">🏃 Швидка (1 сек)</option>
+        </select>
+        
+        <label for="batch-select">Слова на сеанс:</label>
+        <select id="batch-select" class="control-select">
+          <option value="5">5</option>
+          <option value="10" selected>10</option>
+          <option value="15">15</option>
+        </select>
+      </div>
+
+      <div class="speed-display">
+        <div id="speed-word" class="speed-word">Натисніть START</div>
+        <div id="speed-counter" class="speed-counter"></div>
+      </div>
+
+      <div class="button-group">
+        <button id="speed-start" class="btn-primary">▶ START</button>
+        <button id="speed-stop" class="btn-secondary" style="display: none;">⏹ STOP</button>
+      </div>
+
+      <div id="speed-results" class="speed-results" style="display: none;">
+        <h3>Результати сеансу</h3>
+        <div id="speed-results-list" class="results-list"></div>
+      </div>
+    </section>
+
+    <!-- TYPING MODE -->
+    <section id="mode-typing" class="mode-section">
+      <div class="typing-prompt">
+        <div class="typing-meaning">
+          <strong>Значення (meaning):</strong>
+          <div id="typing-meaning-text" class="meaning-display"></div>
+        </div>
+      </div>
+
+      <div class="typing-input-group">
+        <input
+          type="text"
+          id="typing-input"
+          class="typing-input"
+          placeholder="Введіть українське слово..."
+          autocomplete="off"
+        >
+        <button id="typing-submit" class="btn-primary">↩ Перевірити</button>
+      </div>
+
+      <div id="typing-feedback" class="typing-feedback" style="display: none;">
+        <div id="typing-feedback-text"></div>
+      </div>
+
+      <div id="typing-answer" class="typing-answer" style="display: none;">
+        <strong>Правильна відповідь:</strong>
+        <div id="typing-answer-word" class="answer-word"></div>
+      </div>
+
+      <button id="typing-next" class="btn-secondary" style="display: none;">Далі →</button>
+
+      <div class="progress">
+        <div class="progress-text">
+          Слово <span id="tp-current">1</span> з <span id="tp-total">0</span>
+        </div>
+        <div class="progress-bar">
+          <div id="tp-progress-fill" class="progress-fill"></div>
+        </div>
+        <div class="stats">
+          ✓ <span id="tp-correct">0</span> / ✗ <span id="tp-incorrect">0</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer Stats -->
+    <footer class="footer">
+      <div class="stats-box">
+        <p>💾 Progress saved locally | ⌨️ Space = flip | Enter = next</p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Scripts -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
