@@ -1,0 +1,10 @@
+{
+  "name": "ukr-learn",
+  "private": true,
+  "scripts": {
+    "generate-audio": "node --env-file=.env scripts/generate-ukrainian-audio.js"
+  },
+  "dependencies": {
+    "openai": "^4.100.0"
+  }
+}

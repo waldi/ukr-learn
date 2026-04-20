@@ -237,6 +237,16 @@ header .subtitle {
   border-color: var(--accent-primary);
 }
 
+.btn-secondary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-secondary:disabled:hover {
+  background-color: var(--bg-secondary);
+  border-color: var(--bg-tertiary);
+}
+
 .btn-feedback {
   padding: 1rem 2rem;
   border: none;
