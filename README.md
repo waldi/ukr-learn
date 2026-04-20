@@ -6,7 +6,7 @@ The browser app remains a lightweight static site. An optional Node script can g
 
 ## ✨ Features
 
-### 3 Powerful Learning Modes
+### 3 Powerful Learning Modes!
 
 #### 📇 **Flashcard Mode**
 
