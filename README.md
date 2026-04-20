@@ -82,10 +82,13 @@ OPENAI_API_KEY=your_api_key_here npm run generate-audio -- --force
 
 ### Option 2: Deploy to GitHub Pages
 
-1. Push repository to GitHub
-2. Go to Settings → Pages
-3. Set source to `main` branch
-4. Your app is live at `https://yourusername.github.io/ukr-learn`
+This repo keeps the browser app in `app/`, so GitHub Pages is deployed with the included GitHub Actions workflow instead of the branch folder picker.
+
+1. Push repository to GitHub.
+2. Go to Settings → Pages.
+3. Set the source to `GitHub Actions` if GitHub has not already selected it.
+4. Let the `Deploy GitHub Pages` workflow run on the `main` branch.
+5. Your app is live at `https://yourusername.github.io/ukr-learn`
 
 ### Option 3: Use from Any Static Host
 
